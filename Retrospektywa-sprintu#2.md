@@ -1,0 +1,1 @@
+Zostanie uzupełniona po zakończeniu sprintu#2
